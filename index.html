@@ -100,6 +100,14 @@ a{color:var(--accent)}
   box-shadow:0 6px 16px rgba(255,122,51,.30);white-space:nowrap;transition:transform .15s}
 .topbar .mini-cta:active{transform:scale(.96)}
 
+/* ===== hero動画（見出しの横。静止モックの役目を引き継ぐ） =====
+   先頭（見出しの上）には置かない：CTAが559px押し下げられ、ノートPCで画面外に出るため */
+.hero-film{border-radius:16px;overflow:hidden;line-height:0;
+  border:1px solid rgba(255,255,255,.07);box-shadow:0 18px 50px rgba(0,0,0,.45);background:#0a0f1a}
+.hero-film video{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover}
+.hero .mockup{display:none}  /* 動画と同じ盤面なので二重表示を避ける */
+@media (max-width:720px){.hero-film{border-radius:12px;max-width:440px;margin:0 auto;width:100%}}
+
 /* ===== hero ===== */
 .hero{padding:54px 0 30px;display:grid;grid-template-columns:1.05fr .95fr;gap:38px;align-items:center}
 .hero-badge{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;
@@ -341,6 +349,13 @@ footer a{color:var(--muted)}
         <span>✓ チーム内人数無制限</span>
         <span>✓ 自動更新なし</span>
       </div>
+    </div>
+
+    <!-- 紹介映像（11.5秒・音なし・自動再生）。旧: 下の静止モック(.mockup)はCSSで非表示 -->
+    <div class="hero-film">
+      <video src="media/teamboard-hero.mp4" poster="media/teamboard-hero.jpg"
+             autoplay muted loop playsinline preload="metadata"
+             aria-label="作戦盤 TEAM BOARD の紹介映像"></video>
     </div>
 
     <!-- アプリ画面イメージ（実物スクリーンショットに差し替え可） -->
