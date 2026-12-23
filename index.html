@@ -328,12 +328,82 @@ footer a{color:var(--muted)}
   .float-chip.b{left:2px}
 }
 </style>
-</head>
-<body>
+<style>.k{background:#fff;border-radius:22px;padding:20px;position:relative;overflow:hidden;color:#1a2b4a;box-shadow:0 1px 2px rgba(26,43,74,.05),0 10px 26px rgba(26,43,74,.06);display:flex;flex-direction:column;min-width:0;text-align:left}
+.k.navy{background:#1a2b4a;color:#fff}
+.k .kt{font-size:14px;font-weight:700;color:#4c5a72;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.k.navy .kt{color:#c9d3e4}
+.k .big{font-size:58px;font-weight:900;line-height:1.05;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.k .say{font-size:14px;font-weight:700;line-height:1.6;min-height:1.6em}
+.k .txt{font-size:14px;line-height:1.8;color:#4c5a72;margin:12px 0 0}
+.k.navy .txt{color:#c9d3e4}
+.k h3{font-size:19px;font-weight:900;margin:0;line-height:1.5}
+.kb{appearance:none;border:0;font:700 15px/1.2 inherit;font-family:inherit;min-height:48px;padding:12px 20px;border-radius:14px;background:#efebe1;color:#1a2b4a;cursor:pointer;transition:background .25s,color .25s,transform .12s}
+.kb{white-space:nowrap;flex-shrink:0}.k .kt h2{color:#1a2b4a}.kr .kb{flex-shrink:1}
+.kb:active{transform:scale(.97)}
+.kb.on,.kb.go{background:#e2591f;color:#fff}
+.k.navy .kb:not(.on){background:rgba(255,255,255,.13);color:#fff}
+.kb:focus-visible,.fr:focus-visible{outline:3px solid #1a2b4a;outline-offset:2px}
+.k.navy .kb:focus-visible{outline-color:#fff}
+.kr{display:flex;gap:8px}.kr .kb{flex:1}
+.tag{font-size:13px;font-weight:700;border-radius:99px;padding:4px 12px;background:#e2591f;color:#fff;opacity:0;transform:translateY(6px);transition:.35s}
+.tag.show{opacity:1;transform:none}
+.roll{display:inline-block;transition:transform .35s cubic-bezier(.3,1.4,.5,1),opacity .2s}
+.roll.out{transform:translateY(-.35em);opacity:0}
+.bibs{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:14px 0 12px}
+.bib{aspect-ratio:1/1.02;display:block;width:100%}
+.bib path{fill:#e9e5da;transition:fill .35s}.bib.y path{fill:#1a2b4a}.bib.n path{fill:#c9c3b4}
+.bib.me path{fill:#fff;stroke:#e2591f;stroke-width:2.4;stroke-dasharray:4 3}
+.bib.me.y path{fill:#e2591f;stroke-dasharray:none}.bib.me.n path{fill:#c9c3b4;stroke-dasharray:none}
+.bib.pop{animation:pop .5s cubic-bezier(.3,1.6,.5,1)}@keyframes pop{40%{transform:translateY(-9px) scale(1.12)}}
+.cnt{display:flex;gap:18px;font-size:14px;color:#4c5a72;margin-bottom:14px;align-items:baseline}
+.cnt b{font-size:26px;color:#1a2b4a;font-weight:900;margin-left:4px;font-variant-numeric:tabular-nums}
+.stage{position:relative;height:190px;margin:8px -20px 0;overflow:hidden}
+.stage svg{overflow:visible;position:absolute;inset:0;width:100%;height:100%}
+@media(prefers-reduced-motion:reduce){.k *,.k{animation:none!important;transition:none!important}}
+
+:root{--bg:#f3f0e8;--bg2:#f3f0e8;--panel:#fff;--panel2:#faf8f2;--card:#fff;--text:#1a2b4a;--muted:#4c5a72;--accent:#c44812;--accent-d:#c44812;--orange:#e2591f;--line:#e4dfd3;--line-soft:#e4dfd3;--shadow:none;--grad-accent:none;--grad-orange:none}
+body{background:#f3f0e8}
+.topbar{background:rgba(243,240,232,.94)}.logo{background:none;box-shadow:none}
+.topbar .mini-cta,.cta-btn{background:#d14c14;color:#fff;box-shadow:none}.cta-btn:hover{box-shadow:none;background:#b8410f}
+.topbar .mini-cta{font-size:14px;padding:12px 18px}.ttl span{font-size:11px}
+.hero{align-items:start;padding-top:44px;gap:44px;grid-template-columns:1.16fr .84fr}
+.hero-badge{background:none;border:0;padding:0;color:#4c5a72;font-size:14px;letter-spacing:0}
+.hero h1{font-size:min(33px,calc((100vw - 40px)/15.4))}.hero h1 .hl{color:inherit}
+.hero .sub{font-size:16px}.cta-ghost{background:#fff;border:0;font-size:15px}.cta-sub{font-size:14px;line-height:1.7}
+.trust-chips span{background:none;border:0;padding:0;margin-right:10px;color:#1a2b4a;font-size:14px}
+.hcards{display:grid;gap:14px;min-width:0}.mihon{font-size:13px;color:#4c5a72;margin:0;text-align:center}
+.blk h2{font-size:clamp(23px,3.2vw,30px);margin-bottom:12px;word-break:keep-all;overflow-wrap:anywhere}.blk .lead{font-size:15px}
+section.blk{padding:76px 0 0}
+.pain-card,.demo-wrap,.price-card,.safe-card,.step,.trial-card,.price-note{border:0;border-radius:22px;background:#fff}
+.pain-card .x{color:#4c5a72;font-size:15px}.pain-card .arrow{color:#c44812;font-size:14px}.pain-card .o{color:#1a2b4a;font-size:15px}
+.demo-wrap canvas{background:#f3f0e8;box-shadow:none}.demo-ctrl button{border:0;background:#efebe1;font-size:14px;min-height:46px}.demo-ctrl button.play{color:#1a2b4a}.demo-ctrl button.stop{background:#d14c14;color:#fff}.demo-hint{font-size:14px}
+.bento{display:grid;grid-template-columns:1fr 1fr;gap:16px}.bento .k{padding:24px}.bento .stage{margin:8px -24px 0}
+.bento .txt{margin-top:auto;padding-top:16px}
+.left{font-size:14px;font-weight:700;color:#fff}.pts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.pts label{text-align:center;font-size:13px;color:#4c5a72}.pts input{display:block;width:100%;margin-top:5px;height:48px;border:0;border-radius:12px;background:#efebe1;color:#1a2b4a;font:700 18px/1 inherit;font-family:inherit;text-align:center;transition:background .4s,color .4s}.pts input.hit{background:#e2591f;color:#fff}.pts input:focus{outline:3px solid #1a2b4a}.note{font-size:14px;line-height:1.7;font-weight:700;margin:12px 0 0}p,h1,h2,h3,.say{text-wrap:pretty}.wide{grid-column:1/-1;flex-direction:row!important;gap:32px;align-items:center}.wide>div{flex:1;min-width:0}.wide .txt{margin-top:0}.qa{display:flex;flex-direction:column;gap:8px}.qa .kb{margin-top:6px}.bu{max-width:88%;border-radius:16px;padding:10px 16px;font-size:15px;line-height:1.6;transition:.45s cubic-bezier(.3,1.3,.5,1)}.bu.m{align-self:flex-end;background:#1a2b4a;color:#fff}.bu.m.draft{background:#fff;color:#1a2b4a;box-shadow:inset 0 0 0 2px #d9d2c2;transform:translateY(8px)}.bu.r{align-self:flex-start;background:#f3f0e8;opacity:0;transform:translateY(14px)}.bu.r.show{opacity:1;transform:none}.sb{display:flex;align-items:center;justify-content:center;gap:22px;height:190px;margin-top:8px}.sb div{text-align:center}.sb span:first-child{font-size:14px;color:#4c5a72;display:block;margin-bottom:8px}.sb i{width:14px;height:4px;border-radius:3px;background:#1a2b4a;margin-top:26px}
+.sb b{display:block;width:118px;padding:14px 0;border-radius:16px;background:linear-gradient(#26395d 0 49.4%,#0f1b33 49.4% 50.6%,#1a2b4a 50.6%);color:#fff;font-size:66px;line-height:1.1;font-weight:900;font-variant-numeric:tabular-nums}
+.sb b.out{transform:rotateX(80deg);opacity:.4}
+.ml{display:grid;gap:8px;margin-top:14px}
+.fr{appearance:none;border:0;font:inherit;text-align:left;background:#f7f5f0;border-radius:14px;padding:10px 14px 10px 10px;display:flex;align-items:center;gap:14px;cursor:pointer;color:#1a2b4a;transition:background .25s}
+.fr b{font-size:15px;display:block}.fr span{font-size:13px;color:#4c5a72}.fr svg{flex:none;border-radius:9px}.fr.on{background:#fbe5da}
+.lk{display:flex;align-items:center;gap:22px;height:176px}.lk svg{height:150px;flex:none}.shk{transition:transform .5s cubic-bezier(.3,1.5,.5,1)}.lk.open .shk{transform:translateY(-13px)}
+.pw{display:flex;gap:9px;margin-bottom:12px}.pw i{width:15px;height:15px;border-radius:50%;background:#e4dfd3;transition:.2s}.pw i.f{background:#1a2b4a}
+.steps::before{display:none}.step .num,.step:last-child .num{background:#1a2b4a;color:#fff;box-shadow:none}.step .body b{font-size:16px}.step .body span{font-size:15px}
+.steps-note{background:none;border:0;color:#1a2b4a;font-size:14px}
+.price-card.mon{background:#fff;box-shadow:inset 0 0 0 3px #d14c14}.price-card .badge{background:#d14c14;color:#fff;box-shadow:none;font-size:13px}
+.price-card .name{font-size:15px}.price-card .per,.price-card .per b{font-size:14px}.price-card .save{background:none;border:0;color:#1a2b4a;font-size:14px}
+.price-all,.price-note p,.price-note .ex{font-size:14px;color:#4c5a72}.price-note b.nt{font-size:15px}
+.safe-card{text-align:left}.safe-card b{font-size:16px}.safe-card p{font-size:14px}
+.trial-card p,.faq .a{font-size:15px}.faq summary{font-size:15px}.faq summary .q{background:none;font-size:15px}
+.final-cta{background:#1a2b4a;border:0;color:#fff}.final-cta::before,.final-cta::after{display:none}.final-cta p{color:#c9d3e4}.final-cta .trust-chips span{color:#fff}
+.final-cta h2{word-break:keep-all;overflow-wrap:anywhere}
+footer{font-size:13px!important}.ttl span,[style*='font-size:11px']{font-size:13px!important;letter-spacing:.04em!important}
+@media(max-width:760px){.wide{flex-direction:column!important;align-items:stretch;gap:18px}.hero{grid-template-columns:minmax(0,1fr);padding-top:26px;gap:30px}.bento{grid-template-columns:minmax(0,1fr)}.cta-row>a{width:100%;justify-content:center}.sb{gap:14px}.sb b{width:108px;font-size:58px}section.blk{padding-top:60px}.lk{gap:14px}.lk svg{height:130px}}
+</style></head>
+<body><svg width="0" height="0" style="position:absolute"><g id="ballmark"><circle r="20" fill="#e2591f"/><path d="M-20 0H20M0-20V20M-14-14Q0 0-14 14M14-14Q0 0 14 14" fill="none" stroke="#fff" stroke-width="2"/></g></svg>
 
 <div class="topbar">
   <div class="topbar-in">
-    <div class="logo">🏀</div>
+    <div class="logo"><svg viewBox="-22 -22 44 44" width="30" height="30" aria-hidden="true"><use href="#ballmark"/></svg></div>
     <div class="ttl"><b>作戦盤</b><span>TEAM BOARD</span></div>
     <a class="mini-cta" href="https://forms.gle/yQoeWER1qPY8R1Qq9" target="_blank" rel="noopener">無料で体験</a>
   </div>
@@ -344,109 +414,44 @@ footer a{color:var(--muted)}
   <!-- ================= HERO ================= -->
   <div class="hero">
     <div>
-      <span class="hero-badge">🏀 現場のバスケ部から生まれた部活動アプリ</span>
+      <span class="hero-badge">現場のバスケ部から生まれた部活動アプリ</span>
       <h1>連絡も、作戦も、動画も。<br>チームの共有を<span class="hl">ひとつの画面</span>に。<br>顧問の時間を<span class="hl-o">コートに返す</span>。</h1>
       <p class="sub">LINEを遡って集合時間を探す。作戦はその場の口頭だけ。——そんな毎日を、合言葉ひとつで変えられます。選手も保護者も同じ画面。インストール不要で、その日から使えます。</p>
       <div class="cta-row">
-        <a class="cta-btn" href="https://forms.gle/yQoeWER1qPY8R1Qq9" target="_blank" rel="noopener">🖐 まずは無料で体験する</a>
-        <a class="cta-ghost" href="#demo">🎮 作戦盤を触ってみる</a>
+        <a class="cta-btn" href="https://forms.gle/yQoeWER1qPY8R1Qq9" target="_blank" rel="noopener">まずは無料で体験する</a>
+        <a class="cta-ghost" href="#demo">作戦盤を触ってみる</a>
       </div>
       <div class="cta-sub">体験も購入も同じフォームから約1分。お申し込み後、合言葉とURLをメールでお送りします</div>
       <div class="trust-chips">
-        <span>✓ インストール不要</span>
-        <span>✓ 合言葉だけでOK</span>
-        <span>✓ チーム内人数無制限</span>
-        <span>✓ 自動更新なし</span>
+        <span>インストール不要</span>
+        <span>合言葉だけでOK</span>
+        <span>チーム内人数無制限</span>
+        <span>自動更新なし</span>
       </div>
     </div>
 
-    <!-- 紹介映像（11.5秒・音なし・自動再生）。旧: 下の静止モック(.mockup)はCSSで非表示 -->
-    <div class="hero-film">
-      <video src="media/teamboard-hero.mp4" poster="media/teamboard-hero.jpg"
-             autoplay muted loop playsinline preload="metadata"
-             aria-label="作戦盤 TEAM BOARD の紹介映像"></video>
-    </div>
-
-    <!-- アプリ画面イメージ（実物スクリーンショットに差し替え可） -->
-    <div class="mockup">
-      <div class="mock-frame">
-        <div class="mock-head">
-          <div class="mlogo">🏀</div>
-          <div><b>作戦盤アプリ</b><small>TEAM BOARD</small></div>
-        </div>
-        <div class="mock-tabs">
-          <i class="on">🏀 作戦盤</i><i>🎬 動画</i><i>🔒 チーム</i><i>📊 スコア</i>
-        </div>
-        <svg class="mock-court" viewBox="0 0 460 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="作戦盤のプレー図イメージ">
-          <rect width="460" height="330" rx="10" fill="#0f141c"/>
-          <!-- court -->
-          <rect x="46" y="10" width="404" height="310" rx="6" fill="var(--court)" stroke="#37c7df" stroke-width="5"/>
-          <rect x="52" y="16" width="392" height="298" fill="none" stroke="var(--court-line)" stroke-width="2.5"/>
-          <!-- key -->
-          <rect x="188" y="16" width="120" height="105" fill="none" stroke="var(--court-line)" stroke-width="2.5"/>
-          <path d="M188 121 a60 60 0 0 0 120 0" fill="none" stroke="var(--court-line)" stroke-width="2.5"/>
-          <path d="M308 121 a60 60 0 0 1 -120 0" fill="none" stroke="var(--court-line)" stroke-width="2.5" stroke-dasharray="7 7" transform="translate(0,-1) scale(1,-1) translate(0,-241)"/>
-          <!-- rim & board -->
-          <line x1="218" y1="38" x2="278" y2="38" stroke="var(--court-line)" stroke-width="3"/>
-          <circle cx="248" cy="50" r="9" fill="none" stroke="var(--court-line)" stroke-width="2.5"/>
-          <!-- no-charge arc -->
-          <path d="M224 52 a24 24 0 0 0 48 0" fill="none" stroke="var(--court-line)" stroke-width="2.5"/>
-          <!-- 3pt -->
-          <path d="M84 16 v58 a164 164 0 0 0 328 0 v-58" fill="none" stroke="var(--court-line)" stroke-width="2.5"/>
-          <!-- bottom half circle -->
-          <path d="M193 314 a55 55 0 0 1 110 0" fill="none" stroke="var(--court-line)" stroke-width="2.5"/>
-          <!-- bench tokens -->
-          <g font-family="Noto Sans JP,sans-serif" font-weight="900" font-size="13" text-anchor="middle">
-            <circle cx="22" cy="34" r="13" fill="#2f7fe0"/><text x="22" y="38.5" fill="#fff">1</text>
-            <circle cx="22" cy="66" r="13" fill="#2f7fe0"/><text x="22" y="70.5" fill="#fff">2</text>
-            <circle cx="22" cy="98" r="13" fill="#2f7fe0"/><text x="22" y="102.5" fill="#fff">3</text>
-            <circle cx="22" cy="130" r="13" fill="#2f7fe0"/><text x="22" y="134.5" fill="#fff">4</text>
-            <circle cx="22" cy="162" r="13" fill="#2f7fe0"/><text x="22" y="166.5" fill="#fff">5</text>
-            <circle cx="22" cy="200" r="13" fill="#e04338"/><text x="22" y="204.5" fill="#fff">1</text>
-            <circle cx="22" cy="232" r="13" fill="#e04338"/><text x="22" y="236.5" fill="#fff">2</text>
-            <circle cx="22" cy="264" r="13" fill="#e04338"/><text x="22" y="268.5" fill="#fff">3</text>
-            <circle cx="22" cy="296" r="13" fill="#e04338"/><text x="22" y="300.5" fill="#fff">4</text>
-          </g>
-          <!-- play: pass line -->
-          <path d="M248 236 C 300 210 330 170 352 128" fill="none" stroke="#ff7a33" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round"/>
-          <!-- play: movement line -->
-          <path d="M170 190 C 190 150 215 120 236 96" fill="none" stroke="#fdf6ec" stroke-width="3" stroke-linecap="round"/>
-          <path d="M236 96 l-12 2 M236 96 l-2 12" stroke="#fdf6ec" stroke-width="3" stroke-linecap="round" fill="none"/>
-          <!-- players on court -->
-          <g font-family="Noto Sans JP,sans-serif" font-weight="900" font-size="14" text-anchor="middle">
-            <circle cx="248" cy="240" r="15" fill="#2f7fe0" stroke="#fff" stroke-width="2"/><text x="248" y="245" fill="#fff">1</text>
-            <circle cx="352" cy="122" r="15" fill="#2f7fe0" stroke="#fff" stroke-width="2"/><text x="352" y="127" fill="#fff">2</text>
-            <circle cx="166" cy="196" r="15" fill="#2f7fe0" stroke="#fff" stroke-width="2"/><text x="166" y="201" fill="#fff">3</text>
-            <circle cx="252" cy="180" r="14" fill="#e04338" stroke="#fff" stroke-width="2"/><text x="252" y="185" fill="#fff">1</text>
-            <circle cx="330" cy="160" r="14" fill="#e04338" stroke="#fff" stroke-width="2"/><text x="330" y="165" fill="#fff">2</text>
-            <!-- ball -->
-            <circle cx="264" cy="226" r="8" fill="#ff7a33" stroke="#b34a12" stroke-width="2"/>
-          </g>
-        </svg>
-        <div class="mock-legend">
-          <em><span class="dot" style="background:#2f7fe0"></span>オフェンス</em>
-          <em><span class="dot" style="background:#e04338"></span>ディフェンス</em>
-          <em><span class="dot" style="background:#ff7a33"></span>ボール</em>
-          <em>―― 移動　--- パス</em>
-        </div>
-      </div>
-      <div class="float-chip a"><span class="ic">▶</span> プレーをアニメ再生</div>
-      <div class="float-chip b"><span class="ic">📅</span> 出欠もスコアもこの中に</div>
-    </div>
-  </div>
+    <div class="hcards">
+  <div class="k navy" id="kPlan"><div class="kt"><span>次の予定</span><span class="left">あと3日</span></div>
+    <h3 style="margin-top:8px">練習試合</h3>
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin:6px 0 14px"><div><span style="font-size:14px;color:#c9d3e4">集合</span><div class="big"><span class="roll">8:30</span></div></div><svg viewBox="0 0 90 90" width="92" height="92" aria-hidden="true"><ellipse cx="46" cy="84" rx="30" ry="4" fill="#0d1830"/><circle cx="45" cy="44" r="38" fill="url(#gm)"/><circle cx="45" cy="44" r="31" fill="#fff"/><g stroke="#1a2b4a" stroke-width="2.5" stroke-linecap="round"><path d="M45 17v4M45 67v4M18 44h4M68 44h4"/></g><path id="hH" d="M45 44V29" stroke="#1a2b4a" stroke-width="5" stroke-linecap="round"/><path id="hM" d="M45 44V21" stroke="#e2591f" stroke-width="3.5" stroke-linecap="round"/><circle cx="45" cy="44" r="4" fill="#1a2b4a"/></svg></div>
+    <span class="say" style="margin-bottom:10px" aria-live="polite">コーチが直すと、全員の画面に出ます</span><button class="kb" id="bPlan">集合を8:00に直す</button></div>
+  <div class="k" id="kAtt"><div class="kt"><span>出欠</span><span class="say" style="color:#c44812" aria-live="polite"></span></div>
+    <div class="bibs"></div><div class="cnt"><span>出席<b class="roll cy">9</b></span><span>欠席<b class="roll cn">1</b></span><span>未回答<b class="roll cu">2</b></span></div>
+    <div class="kr"><button class="kb" data-a="y">出席</button><button class="kb" data-a="n">欠席</button></div></div>
+  <p class="mihon">カードは押すと動きます。予定と人数は例です。</p>
+</div></div>
 
   <!-- ================= LIVE DEMO ================= -->
   <section class="blk rv" id="demo">
-    <span class="eyebrow">TRY IT NOW</span>
     <h2>実際に触れる作戦盤</h2>
-    <p class="lead">選手はドラッグして自由に動かせます。ボタンを押すと、実際のプレー例がそのままアニメーションで再生されます。</p>
+    <p class="lead">コート上でプレーを描いて、コーチ用・選手用に分けて保存できます。選手はドラッグして自由に動かせます。ボタンを押すと、実際のプレー例がそのままアニメーションで再生されます。</p>
     <div class="demo-wrap">
       <canvas id="demoCourt" aria-label="作戦盤デモ（ドラッグで操作できます）"></canvas>
       <div class="demo-ctrl">
         <button class="play" onclick="demoLoadPlay('pr')">▶ P&amp;R（ロール）を再生</button>
         <button class="play" onclick="demoLoadPlay('pn')">▶ パス&amp;ランを再生</button>
         <button class="stop" id="demoStopBtn" style="display:none" onclick="demoStop()">■ 停止</button>
-        <button onclick="demoReset()">↺ リセット</button>
+        <button onclick="demoReset()">リセット</button>
       </div>
       <div class="demo-hint" id="demoStatus">左のベンチの選手をコートへドラッグして自由に配置できます</div>
     </div>
@@ -454,75 +459,49 @@ footer a{color:var(--muted)}
 
   <!-- ================= 悩み ================= -->
   <section class="blk rv">
-    <span class="eyebrow">PROBLEM → SOLUTION</span>
     <h2>こんなお悩み、ありませんか？</h2>
     <p class="lead">部活動の「連絡・共有」のモヤモヤを、これひとつで解決します</p>
     <div class="pain-grid">
       <div class="pain-card">
-        <div class="x">✗ 大事な連絡がLINEの会話で流れてしまう</div>
-        <div class="arrow">▼ 作戦盤なら</div>
-        <div class="o">✓ 予定・集合時間・経路がいつでも同じ場所に。保護者も同じ画面で確認でき、送迎も応援も迷わない。</div>
+        <div class="x">大事な連絡がLINEの会話で流れてしまう</div>
+        <div class="arrow">作戦盤なら</div>
+        <div class="o">予定・集合時間・経路がいつでも同じ場所に。保護者も同じ画面で確認でき、送迎も応援も迷わない。</div>
       </div>
       <div class="pain-card">
-        <div class="x">✗ 作戦や動きを口頭でしか伝えられない</div>
-        <div class="arrow">▼ 作戦盤なら</div>
-        <div class="o">✓ コート上にプレーを描いて保存。アニメーションで動きがひと目でわかる。</div>
+        <div class="x">作戦や動きを口頭でしか伝えられない</div>
+        <div class="arrow">作戦盤なら</div>
+        <div class="o">コート上にプレーを描いて保存。アニメーションで動きがひと目でわかる。</div>
       </div>
       <div class="pain-card">
-        <div class="x">✗ 出欠確認・参考動画の共有がバラバラで大変</div>
-        <div class="arrow">▼ 作戦盤なら</div>
-        <div class="o">✓ 出欠もお手本動画も選手ごとに管理。合言葉ひとつで全員が見られる。</div>
+        <div class="x">出欠確認・参考動画の共有がバラバラで大変</div>
+        <div class="arrow">作戦盤なら</div>
+        <div class="o">出欠もお手本動画も選手ごとに管理。合言葉ひとつで全員が見られる。</div>
       </div>
     </div>
   </section>
 
   <!-- ================= features ================= -->
   <section class="blk rv">
-    <span class="eyebrow">FEATURES</span>
     <h2>できること</h2>
     <p class="lead">今、現場のバスケ部で実際に使われている機能です</p>
-    <div class="feat-grid">
-      <div class="feat-card">
-        <div class="ic">🏀</div>
-        <h3>作戦盤</h3>
-        <p>コート上でプレーを描いて保存。アニメーションで動きを再生できます。コーチ用・選手用でそれぞれ管理。</p>
-      </div>
-      <div class="feat-card warm">
-        <div class="ic">🎬</div>
-        <h3>動画ライブラリ</h3>
-        <p>YouTubeなどの動画URLを貼るだけで、チーム全員／選手ごとに動画を共有。アプリ内でそのまま再生できます。</p>
-      </div>
-      <div class="feat-card">
-        <div class="ic">📋</div>
-        <h3>練習メニュー</h3>
-        <p>作戦盤で作った動き・選手のラン・YouTube動画をひとつのメニューにまとめて共有。タップした場所からすぐに動きや動画を見られます。</p>
-      </div>
-      <div class="feat-card warm">
-        <div class="ic">📅</div>
-        <h3>予定・質問掲示板</h3>
-        <p>練習試合・大会の予定を共有。集合時間や経路メモも。質問箱で選手・保護者からの相談も受け付けられます。</p>
-      </div>
-      <div class="feat-card">
-        <div class="ic">👥</div>
-        <h3>名簿・出欠・スコア</h3>
-        <p>チーム分け（名称も自由に変更可）と背番号を管理。試合ごとの出欠確認、得点記録も残せます。</p>
-      </div>
-      <div class="feat-card warm">
-        <div class="ic">🔒</div>
-        <h3>合言葉だけでOK</h3>
-        <p>アカウント登録は不要。チーム共通の合言葉を知っている人だけが、同じ情報を見られます。</p>
-      </div>
-      <div class="feat-card">
-        <div class="ic">📱</div>
-        <h3>インストール不要</h3>
-        <p>ブラウザで開くだけ。スマホ・タブレット・PC、どの端末からでもすぐに使えます。</p>
-      </div>
-    </div>
-  </section>
+    <div class="bento">
+  <div class="k wide" id="kQ"><div><h3>予定・質問掲示板</h3><p class="txt">練習試合・大会の予定を共有。集合時間や経路メモも。質問箱で選手・保護者からの相談も受け付けられます。</p></div>
+    <div class="qa"><div class="bu m draft">土曜の持ち物を教えてください</div><div class="bu r">お弁当・水筒・ゼッケンです</div><button class="kb" id="bQ">質問を送る</button></div></div>
+  <div class="k" id="kScore"><h3>名簿・出欠・スコア</h3><div class="sb"><div><span>自分たち</span><b class="roll" id="sA">38</b></div><i></i><div><span>相手</span><b>36</b></div></div>
+    <div class="pts"><label><span>4番</span><input type="text" inputmode="numeric" maxlength="2" value="10" aria-label="4番の得点"></label><label><span>5番</span><input type="text" inputmode="numeric" maxlength="2" value="8" aria-label="5番の得点"></label><label><span>6番</span><input type="text" inputmode="numeric" maxlength="2" value="9" aria-label="6番の得点"></label><label><span>7番</span><input type="text" inputmode="numeric" maxlength="2" value="6" aria-label="7番の得点"></label><label><span>8番</span><input type="text" inputmode="numeric" maxlength="2" value="5" aria-label="8番の得点"></label></div><p class="note">コーチが背番号ごとに得点を入れると、合計が出ます。</p>
+    <p class="txt">チーム分け（名称も自由に変更可）と背番号を管理。試合ごとの出欠確認、得点記録も残せます。</p></div>
+  <div class="k" id="kVid"><h3>動画ライブラリ</h3><div class="stage"></div><div style="display:flex;align-items:center;gap:14px;margin-top:14px"><button class="kb" data-play>お手本を再生</button><span class="say" aria-live="polite"></span></div>
+    <p class="txt">YouTubeなどの動画URLを貼るだけで、チーム全員／選手ごとに動画を共有。アプリ内でそのまま再生できます。</p></div>
+  <div class="k" id="kMenu"><h3>練習メニュー</h3><div class="ml"></div>
+    <p class="txt">作戦盤で作った動き・選手のラン・YouTube動画をひとつのメニューにまとめて共有。タップした場所からすぐに動きや動画を見られます。</p></div>
+  <div class="k" id="kKey"><h3>合言葉だけでOK</h3><div class="lk"><svg viewBox="0 0 120 130" aria-hidden="true"><ellipse cx="60" cy="122" rx="40" ry="5" fill="#8d7a55" opacity=".35" filter="url(#sf)"/><path class="shk" d="M36 62V40a24 24 0 0 1 48 0v22" fill="none" stroke="url(#gm)" stroke-width="11"/><rect x="20" y="56" width="80" height="62" rx="16" fill="url(#gb)"/><circle cx="60" cy="82" r="7" fill="#5b2208"/><path d="M60 84v14" stroke="#5b2208" stroke-width="6" stroke-linecap="round"/></svg><div><div class="pw" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><span class="say" aria-live="polite">合言葉を入れてください</span></div></div>
+    <button class="kb" id="bKey">合言葉を入れる</button>
+    <p class="txt">アカウント登録は不要。チーム共通の合言葉を知っている人だけが、同じ情報を見られます。ブラウザで開くだけなので、スマホ・タブレット・PCのどの端末からでもすぐに使えます。</p></div>
+</div>
+</section>
 
   <!-- ================= steps ================= -->
   <section class="blk rv">
-    <span class="eyebrow">HOW TO START</span>
     <h2>使い方はかんたん3ステップ</h2>
     <p class="lead">最短でお申し込みのその日から使い始められます</p>
     <div class="steps">
@@ -539,12 +518,11 @@ footer a{color:var(--muted)}
         <div class="body"><b>その日からチームで共有スタート</b><span>合言葉を選手・保護者に伝えるだけで使い始められます。</span></div>
       </div>
     </div>
-    <p class="steps-note">✓ フォームを送信しただけでは料金は発生しません。お支払い前であればキャンセルも可能です。</p>
+    <p class="steps-note">フォームを送信しただけでは料金は発生しません。お支払い前であればキャンセルも可能です。</p>
   </section>
 
   <!-- ================= pricing ================= -->
   <section class="blk rv">
-    <span class="eyebrow">PRICING</span>
     <h2>料金プラン</h2>
     <p class="lead">1チームでご契約いただければ、人数に関わらず何人でもお使いいただけます</p>
     <div class="price-grid">
@@ -558,19 +536,19 @@ footer a{color:var(--muted)}
         <div class="name">3ヶ月契約</div>
         <div class="yen">¥7,500</div>
         <div class="per">月あたり <b>¥2,500</b></div>
-        <div class="save">🔥 ¥1,500 おトク</div>
+        <div class="save">¥1,500 おトク</div>
       </div>
       <div class="price-card mon">
-        <div class="badge">⭐ おすすめ｜月あたり最安</div>
+        <div class="badge">おすすめ｜月あたり最安</div>
         <div class="name">半年契約</div>
         <div class="yen">¥12,000</div>
         <div class="per">月あたり <b>¥2,000</b></div>
-        <div class="save">🔥 ¥6,000 おトク</div>
+        <div class="save">¥6,000 おトク</div>
       </div>
     </div>
     <p class="price-all">どのプランも<b>機能はすべて同じ</b>です。人数無制限で、全機能をお使いいただけます。</p>
     <div class="price-note">
-      <b class="nt">📌 有効期限について</b>
+      <b class="nt">有効期限について</b>
       <p>各プランの有効期限は<b>月末締め</b>です。お申し込み月を1ヶ月目として、プラン最終月の末日までご利用いただけます。
       <span class="ex">（例：1ヶ月プランは、月のどの日にお申し込みいただいても、その月の末日まで）</span></p>
       <p>月の途中からご検討の方は、まず<b>無料の体験版</b>で試して、月初からご購入いただくのがおすすめです。体験中に入力したデータはそのまま引き継げます。</p>
@@ -580,27 +558,22 @@ footer a{color:var(--muted)}
 
   <!-- ================= safety ================= -->
   <section class="blk rv">
-    <span class="eyebrow">SAFETY</span>
     <h2>はじめてでも、安心して始められます</h2>
     <p class="lead">「よくわからないまま契約してしまった」が起きない仕組みにしています</p>
     <div class="safe-grid">
       <div class="safe-card">
-        <div class="ic">🔄</div>
         <b>自動更新なし</b>
         <p>期限が来たら自動で終了。解約手続きは不要で、気づかないうちに請求が続く心配がありません。</p>
       </div>
       <div class="safe-card">
-        <div class="ic">🖐</div>
         <b>体験版で試せる</b>
         <p>購入前に実際の画面を操作して確認できます。チームに合うか見てから決められます。</p>
       </div>
       <div class="safe-card">
-        <div class="ic">📧</div>
         <b>メールで相談できる</b>
         <p>導入前の質問も、導入後の「これどうやるの？」も、<a href="mailto:info@ginza-training.com">メール</a>でお気軽にどうぞ。</p>
       </div>
       <div class="safe-card">
-        <div class="ic">🏀</div>
         <b>現場で毎日使われています</b>
         <p>現役の中学バスケ部で実際に使われているアプリです。現場の声をもとに改善を続けています。</p>
       </div>
@@ -609,18 +582,16 @@ footer a{color:var(--muted)}
 
   <!-- ================= trial ================= -->
   <section class="blk rv" id="trial">
-    <span class="eyebrow">FREE TRIAL</span>
     <h2>まずは、無料体験から</h2>
     <div class="trial-card">
-      <h3>🖐 保存も含めた全機能を、無料で試せます</h3>
+      <h3>保存も含めた全機能を、無料で試せます</h3>
       <p>実際の画面や操作感を見てから検討したいという方は、同じ申し込みフォームで「体験」をお選びください。<br>お申し込み後、体験用の合言葉をお送りします。体験中も<b>保存を含む全機能</b>をそのままお使いいただけます。ご購入いただくと、体験中に入力した予定や名簿などのデータもそのまま引き継げます。</p>
-      <a class="cta-btn" href="https://forms.gle/yQoeWER1qPY8R1Qq9" target="_blank" rel="noopener">🖐 無料体験を申し込む</a>
+      <a class="cta-btn" href="https://forms.gle/yQoeWER1qPY8R1Qq9" target="_blank" rel="noopener">無料体験を申し込む</a>
     </div>
   </section>
 
   <!-- ================= faq ================= -->
   <section class="blk rv">
-    <span class="eyebrow">FAQ</span>
     <h2>よくある質問</h2>
     <div class="faq">
       <details>
@@ -685,12 +656,12 @@ footer a{color:var(--muted)}
   <div class="final-cta rv">
     <h2>チームの「共有」を、今日から変えませんか？</h2>
     <p>体験の申し込みは約1分。合言葉が届いたその日から、チーム全員で使えます。<br>気に入ったら、体験中のデータそのままで有料プランへ。</p>
-    <a class="cta-btn" href="https://forms.gle/yQoeWER1qPY8R1Qq9" target="_blank" rel="noopener">🏀 まずは無料体験から始める</a>
+    <a class="cta-btn" href="https://forms.gle/yQoeWER1qPY8R1Qq9" target="_blank" rel="noopener">まずは無料体験から始める</a>
     <div class="trust-chips">
-      <span>✓ 自動更新なし</span>
-      <span>✓ 体験版あり</span>
-      <span>✓ 人数無制限</span>
-      <span>✓ インストール不要</span>
+      <span>自動更新なし</span>
+      <span>体験版あり</span>
+      <span>人数無制限</span>
+      <span>インストール不要</span>
     </div>
   </div>
 
@@ -731,9 +702,9 @@ footer a{color:var(--muted)}
   function drawCourt(){
     const w=COURT.wm, l=COURT.lm;
     const cp=9, cl=mx(0)-cp, ct=my(0)-cp, cw=w*scale+cp*2, ch=l*scale+cp*2;
-    ctx.fillStyle='#0f141c'; ctx.fillRect(0,0,W,H);
+    ctx.fillStyle='#f3f0e8'; ctx.fillRect(0,0,W,H);
     ctx.fillStyle='#c8965a'; ctx.fillRect(cl,ct,cw,ch);
-    ctx.strokeStyle='#3aa6b9'; ctx.lineWidth=4; ctx.strokeRect(cl+2,ct+2,cw-4,ch-4);
+    ctx.strokeStyle='#1a2b4a'; ctx.lineWidth=4; ctx.strokeRect(cl+2,ct+2,cw-4,ch-4);
     line(2);
     ctx.strokeRect(mx(0),my(0),w*scale,l*scale);
     const cx=w/2, basketY=1.575;
@@ -892,5 +863,61 @@ footer a{color:var(--muted)}
   document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
 })();
 </script>
-</body>
+<script>const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const $=(s,r=document)=>r.querySelector(s);
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+function roll(el,v){ v=String(v); if((el.dataset.v??el.textContent)===v)return; el.dataset.v=v; el.classList.add('out'); setTimeout(()=>{el.textContent=el.dataset.v;el.classList.remove('out')},RM?0:190); }
+const BIB='<path d="M10 3h7c1 5 13 5 14 0h7l0 9c0 4 2 6 5 7v20a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3V19c3-1 5-3 5-7z"/>';
+const DEFS='<defs><radialGradient id="gb" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#ffb072"/><stop offset=".45" stop-color="#ec7430"/><stop offset="1" stop-color="#a83c0c"/></radialGradient><radialGradient id="gh" cx=".38" cy=".3" r=".85"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#e4dfd3"/><stop offset="1" stop-color="#b7b09f"/></radialGradient><linearGradient id="gm" x1="0" x2="1"><stop offset="0" stop-color="#f6f3ea"/><stop offset="1" stop-color="#c8c1b0"/></linearGradient><filter id="sf" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter></defs>';
+document.body.insertAdjacentHTML('afterbegin','<svg width="0" height="0" style="position:absolute" aria-hidden="true">'+DEFS+'</svg>');
+const BALL='<circle r="20" fill="url(#gb)"/><g fill="none" stroke="#5b2208" stroke-width="1.5" opacity=".75"><path d="M-20 0H20M0-20V20M-14-14Q0 0-14 14M14-14Q0 0 14 14"/></g>';
+/* 出欠 */
+function attend(root,say){
+  const g=$('.bibs',root), st='yyyyyyyyynu?'.split(''); st[10]='u';
+  g.innerHTML=st.map((s,i)=>'<svg viewBox="0 0 48 45" class="bib '+(i==11?'me':s=='u'?'':s)+'" aria-hidden="true">'+BIB+'</svg>').join('');
+  const me=g.lastElementChild;let cur='';
+  const paint=()=>{const y=9+(cur=='y'),n=1+(cur=='n');roll($('.cy',root),y);roll($('.cn',root),n);roll($('.cu',root),12-y-n);
+    me.classList.toggle('y',cur=='y');me.classList.toggle('n',cur=='n');
+    root.querySelectorAll('[data-a]').forEach(b=>{b.classList.toggle('on',b.dataset.a==cur);b.setAttribute('aria-pressed',b.dataset.a==cur)});
+    $('.say',root).textContent=cur=='y'?'出席で出しました':cur=='n'?'欠席で出しました':say;};
+  root.set=v=>{cur=cur==v?'':v;me.classList.remove('pop');void me.getBoundingClientRect();if(cur)me.classList.add('pop');paint()};
+  root.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>root.set(b.dataset.a));paint();
+}
+/* シュートの弧(動画カード・シュートカード) */
+function shot(root,done,idle){
+  const s=$('.stage',root);
+  s.innerHTML='<svg viewBox="0 0 340 190" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><rect x="-400" y="158" width="1140" height="32" fill="#e8dcc6"/><path d="M-400 158H740" stroke="#d3c3a4" stroke-width="1.5"/><rect x="300" y="26" width="8" height="134" rx="3" fill="url(#gm)"/><rect x="282" y="22" width="9" height="62" rx="2.5" fill="#fff" stroke="#c9c3b4" stroke-width="1.5"/><path class="arc" d="M62 132C110 -12 214 -22 262 70" fill="none" stroke="#e2591f" stroke-width="2.5" stroke-dasharray="2 8" stroke-linecap="round" opacity=".55"/><ellipse class="sh" cx="62" cy="166" rx="20" ry="5" fill="#8d7a55" opacity=".45" filter="url(#sf)"/><path d="M243 70a19 5 0 0 1 38 0" fill="none" stroke="#c2410c" stroke-width="4"/><g class="bl">'+BALL+'</g><g class="net" fill="none" stroke="#a9a290" stroke-width="1.5"><path d="M245 72l7 32M254 74l4 30M263 75v29M272 74l-4 30M279 72l-7 32M248 86l28 0M250 96l24 0"/></g><path d="M243 70a19 5 0 0 0 38 0" fill="none" stroke="#e2591f" stroke-width="4"/></svg>';
+  const p=$('.arc',s),b=$('.bl',s),sh=$('.sh',s),net=$('.net',s),L=p.getTotalLength();let run=false;
+  const put=(x,y,r,k=.82)=>{b.setAttribute('transform','translate('+x+' '+y+') rotate('+r+') scale('+k+')');sh.setAttribute('cx',x);sh.setAttribute('opacity',Math.max(.08,.5-(150-y)/330))};
+  put(62,132,0);
+  root.play=()=>{if(run)return;run=true;$('.say',root).textContent=idle[1];const t0=performance.now();
+    (function f(t){let q=(t-t0)/1000;if(RM)q=9;
+      if(q<1.15){const e=q/1.15,pt=p.getPointAtLength(L*e);put(pt.x,pt.y,-e*420)}
+      else if(q<1.75){const e=(q-1.15)/.6;put(262,70+e*e*78,-420-e*40);net.setAttribute('transform','translate(0 '+Math.sin(e*9)*3*(1-e)+')')}
+      else if(q<2.5){const e=(q-1.75)/.75;put(262-e*26,148-Math.abs(Math.sin(e*Math.PI*2))*26*(1-e),-460-e*90)}
+      else{put(236,148,-550);$('.say',root).textContent=done;setTimeout(()=>{put(62,132,0);$('.say',root).textContent=idle[0];run=false},2200);return}
+      requestAnimationFrame(f)})(t0)};
+  $('.say',root).textContent=idle[0];$('[data-play]',root).onclick=root.play;
+}
+/* 画面に入ったら1回だけ自動で動かす */
+function once(el,fn,delay=500){let hit=false;['pointerdown','click','focusin'].forEach(n=>el.addEventListener(n,()=>hit=true,{once:true}));const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){io.disconnect();setTimeout(()=>{if(!hit)fn()},delay)}},{threshold:.55});io.observe(el)}
+
+let late=false;const kp=$('#kPlan');
+function plan(){late=!late;roll($('.roll',kp),late?'8:00':'8:30');$('.say',kp).textContent=late?'保存しました。全員に8:00と出ます':'コーチが直すと、全員の画面に出ます';
+ $('#bPlan').textContent=late?'8:30に戻す':'集合を8:00に直す';hands(late?0:30)}
+function hands(m){$('#hM').setAttribute('transform','rotate('+m*6+' 45 44)');$('#hH').setAttribute('transform','rotate('+(240+m/2)+' 45 44)')}
+$('#hM').style.transition=$('#hH').style.transition='transform .6s';hands(30);$('#bPlan').onclick=plan;
+attend($('#kAtt'),'');
+const PT=[...document.querySelectorAll('.pts input')],total=()=>roll($('#sA'),PT.reduce((t,x)=>t+(parseInt(x.value.normalize('NFKC'),10)||0),0));PT.forEach(x=>{x.oninput=total;x.onfocus=()=>x.select()});
+shot($('#kVid'),'もう一度見られます',['','再生中']);
+const MENU=[['ピック&ロール','作戦盤の動き',[[14,42],[30,30],[44,14]]],['カットの走り方','選手のラン',[[10,14],[34,24],[30,46]]],['パス&ラン','作戦盤の動き',[[46,44],[14,34],[32,12]]]];
+const ml=$('.ml');ml.innerHTML=MENU.map((m,i)=>{const p='M'+m[2].map(x=>x.join(' ')).join('L');return '<button class="fr" data-i="'+i+'"><svg viewBox="0 0 60 56" width="66" height="60" aria-hidden="true"><rect width="60" height="56" fill="#c8965a"/><g fill="none" stroke="#fff" stroke-width="1.4" opacity=".85"><path d="M20 0v22h20V0M4 0v8a26 26 0 0 0 52 0V0"/></g><path class="p" d="'+p+'" fill="none" stroke="#1a2b4a" stroke-width="2" stroke-dasharray="3 3"/><circle class="d" r="5.5" fill="#1a2b4a" stroke="#fff" stroke-width="1.5" transform="translate('+m[2][0]+')"/></svg><div><b>'+m[0]+'</b><span>'+m[1]+'</span></div></button>'}).join('');
+ml.querySelectorAll('.fr').forEach(b=>b.onclick=()=>{ml.querySelectorAll('.fr').forEach(x=>x.classList.toggle('on',x==b));const p=$('.p',b),d=$('.d',b),L=p.getTotalLength(),t0=performance.now();(function f(t){const e=RM?1:Math.min(1,(t-t0)/1300),q=p.getPointAtLength(L*e);d.setAttribute('transform','translate('+q.x+' '+q.y+')');if(e<1)requestAnimationFrame(f)})(t0)});
+let kb=false;async function key(){if(kb)return;kb=true;const k=$('#kKey'),l=$('.lk',k),d=[...k.querySelectorAll('.pw i')],y=$('.say',k),b=$('#bKey');
+ if(l.classList.contains('open')){l.classList.remove('open');d.forEach(x=>x.classList.remove('f'));y.textContent='合言葉を入れてください';b.textContent='合言葉を入れる';b.classList.remove('on')}
+ else{for(const x of d){x.classList.add('f');await wait(RM?0:130)}l.classList.add('open');y.textContent='チームの画面が開きました';b.textContent='もう一度見る';b.classList.add('on')}kb=false}
+$('#bKey').onclick=key;
+let sent=false;function ask(){sent=!sent;$('.bu.m').classList.toggle('draft',!sent);setTimeout(()=>$('.bu.r').classList.toggle('show',sent),sent&&!RM?700:0);$('#bQ').textContent=sent?'もう一度見る':'質問を送る'}$('#bQ').onclick=ask;once($('#kQ'),ask,900);
+once(kp,plan,1500);once($('#kVid'),()=>$('#kVid').play());once(ml,()=>ml.firstElementChild.click(),700);once($('#kKey'),key,900);once($('#kScore'),()=>{const x=PT[3];x.value=8;x.classList.add('hit');total();setTimeout(()=>x.classList.remove('hit'),1400)},900);
+</script></body>
 </html>
